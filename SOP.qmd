@@ -916,6 +916,11 @@ Procedures below are based on settlement of particles of **max diameter 10 um an
 | 20,000 × g | 11.76 min | 9.83 min | 16.4% |
 | 23,600 × g | 9.96 min | 8.33 min | 16.4% |
 
+**References:**
+
+- Trucent. (2023, November 6). What is Stokes’ Law? Trucent. https://www.trucent.com/what-is-stokes-law/
+- Abbott, S. (n.d.). Stokes Sedimentation Calculator | Practical Solubility Science | Prof Steven Abbott. Copyright Prof Steven Abbott 2015-2024. All Rights Reserved. https://www.stevenabbott.co.uk/practical-solubility/stokes.php
+
 :::
 
 [Back to top](#top)
