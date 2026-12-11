@@ -762,14 +762,16 @@ These below are some notes specifically applied to my research projects:
 
 ## **Centrifuge**
 
-![](SOP_files/figures/centrifuge.png){width="3in"}
+::: panel-tabset
+### **245 Centrifuge**
 
-**245 Centrifuge**
+![](SOP_files/figures/Centrifuge_245_open.png){width="3in"}
+![](SOP_files/figures/Centrifuge_245_closed.png){width="3in"}
 
 ::: callout-important
 -   "CE" clears the centrifuge alarm, if it ever get activated.
--   Metal Free Tubes maximum speed is 1200 RCF.
--   Ultra 30 mL darkish tubes, have a maximum speed of 1500 RCF.
+-   Metal Free Tubes VWR Centrifuge Tubes maximum force is 12500xg RCF.
+-   Ultra 30 mL darkish tubes, have a maximum speed of 1500xg RCF.
 -   Clean the rotors with wipes or water.
 :::
 
@@ -779,7 +781,7 @@ These below are some notes specifically applied to my research projects:
 -   Check that the rotor and lead that you choose are same model.
 -   Weight the tubes with sample that you are using, as you will have to balance them out by putting them in opposite directions on the rotor.
 
-![Balancing out the tubes on the rotor](SOP_files/figures/centrifuge_rotor_balance.gif){width="2in"}
+![Balancing out the tubes on the rotor](SOP_files/figures/centrifuge_rotor_balance.gif){width="1.5in"}
 
 -   Lock the 2 leads on the rotor
     -   Big lead = cover for the rotor
@@ -792,28 +794,129 @@ These below are some notes specifically applied to my research projects:
     -   **Rotor**
     -   (look for the name of the model of rotor you are using)
     -   Set the Max speed of rotation. You have 2 options:
-        -   **RCF** (this one is to report on the manuscripts, Jon likes this one, because it doesnt change by the rotor).
+        -   **RCF** (this one is to report on the manuscripts, Jon likes this one, because it doesn't change by the rotor).
         -   RPM (do not recommend using this one)
     -   **START**
 
-![Centrifuge in 245](SOP_files/figures/centrifuge1.png){width="4in"}
+![](SOP_files/figures/Centrifuge_245_rotor_SS34.png){width="3.5in"}
+![](SOP_files/figures/Centrifuge_245_tubes.png){width="3.5in"}
 
-**518 Ultracentrifuge**
+Procedures below are based on settlement of particles of **max diameter 10 um and minimum diameter 0.1 um.**
 
-![518 Ultracentrifuge](SOP_files/figures/Centrifuge_518.png){width="4in"}
+-   Rotor: SS-34 (rotor code on software: 05)
+-   Tubes: Thermo Scientific Nalgene. Oak Ridge Centrifuge Tube with Sealing Cap, PPCO. Size: 30mL. Cat. No. 3139-0030
+-   Set the velocity to **14,000 rpm**, which for this specific rotor is **23,500 × g** of RCF at the maximum rotor radius.
+-   Centrifuge for **15 min**.
+-   The rotor can fit just **8 vessels per time**. Refer to the rounds calculation tab to check how to organize the rounds of centrifuge.
+
+| Particle diameter | RCF 10,000 × g | RCF 12,500 × g | RCF 20,000 × g | RCF 23,600 × g |
+|---:|---:|---:|---:|---:|
+| 1 µm | 0.235 minutes | 0.188 | 0.118 | 0.100 |
+| 0.5 µm | 0.94 minutes | 0.75 | 0.47 | 0.40 |
+| 0.2 µm | 5.88 minutes | **4.70** | 2.94 | 2.49 |
+| **0.1 µm** | **23.52** minutes | **18.81** | **11.76** | **9.96** |
+| 0.05 µm | 94.07 | 75.26 minutes | 47.03 | 39.86 |
+
+**Parameters used in the calculations**
+
+| Parameter | Value |
+|---|---|
+| Centrifuge | Sorvall RC6 Plus Superspeed |
+| Rotor | Sorvall SS-34 |
+| Bottle/Tube | Nalgene Oak Ridge PPCO 30mL, PN 3139-0030 (proposed) |
+| Required tube adapter | PN 75003027 |
+| Rotor type | Fixed angle |
+| Rotor angle | 34° |
+| Rotor material | Aluminum |
+| Rotor capacity | 8 × 50 mL (for this case)|
+| Rotor identification code | 05 |
+| Maximum rotor speed | 20,000 rpm |
+| Maximum rotor RCF | 47,808 × g |
+| Minimum rotor radius | 3.27 cm |
+| Maximum rotor radius | 10.70 cm |
+| Average rotor radius | 6.985 cm |
+| Maximum permissible sample density | 1.20 g/cm³ |
+| Rotor K-factor at maximum speed | 750 |
+| Particle density | 2.65 g/cm³ |
+| Fluid density | 1.00 g/cm³ |
+| Dynamic viscosity | 1.00 mPa·s |
+| Tailings mass | 0.006 g (for this case) |
+| Fluid volume | 30 mL (for this case) |
+| Solid concentration | 0.200 g/L |
+| Solid-to-liquid ratio | 1:5,000 (g:mL) |
+
+
+### **518 Ultracentrifuge**
+
+![Thermo Scientific Sorvall WX+ ultracentrifuge in 518](SOP_files/figures/Centrifuge_518.png){width="4in"}
 
 -   Thermo Scientific Sorvall WX+ ultracentrifuge in 518 lab.
 -   Rotor: Fiberlite F37L-8×100 fixed-angle.
-
-![Fiberlite F37L-8×100 fixed-angle](SOP_files/figures/Centrifuge_518_rotor.png){width="3in"}
-
 -   Bottles: 010-1333 polycarbonate.
 
-![010-1333 polycarbonate bottles](SOP_files/figures/Centrifuge_518_bottle.png){width="3in"}
+![](SOP_files/figures/Centrifuge_518_rotor.png){width="3in"}
+![](SOP_files/figures/Centrifuge_518_bottle.png){width="3.5in"}
 
--   Set the velocity to **12,260 rpm**, which for this specific rotor is **20,000 × g** at the maximum rotor radius.
+Procedures below are based on settlement of particles of **max diameter 10 um and minimum diameter 0.1 um.**
+
+-   Set the velocity to **12,260 rpm**, which for this specific rotor is **20,000 × g** of RCF at the maximum rotor radius.
 -   Centrifuge for **10 min**.
 -   The rotor can fit just **8 vessels per time**.
+
+
+| Particle diameter | RCF 10,000 × g | RCF 12,500 × g | RCF 20,000 × g | RCF 23,600 × g |
+|---:|---:|---:|---:|---:|
+| 1 µm | 0.197 minutes | 0.157 | 0.098 | 0.083 |
+| 0.5 µm | 0.79 minutes | 0.63 | 0.39 | 0.33 |
+| 0.2 µm | 4.92 minutes | 3.93 | 2.46 | 2.08 |
+| **0.1 µm** | **19.67** minutes | **15.73** | **9.83** | **8.33** |
+| 0.05 µm | 78.67 minutes | 62.93 | 39.33 | 33.33 |
+
+**Parameters used in the calculations**
+
+| Parameter | Value |
+|---|---:|
+| Centrifuge | Sorvall WX+ Ultra Series |
+| Rotor | Fiberlite F37L-8×100 |
+| Bottle | PN 010-1333 |
+| Maximum rotor speed | 37,000 rpm |
+| Maximum rotor RCF | 182,460 × g |
+| Minimum rotor radius | 4.88 cm |
+| Maximum rotor radius | 11.90 cm |
+| Particle density | 2.65 g/cm³ |
+| Fluid density | 1.00 g/cm³ |
+| Dynamic viscosity | 1.00 mPa·s |
+| Tailings mass | 0.010 g (for this case) |
+| Fluid volume | 50 mL (for this case)  |
+| Solid concentration | 0.200 g/L |
+
+### **Centrifuge Comparison**
+
+| Parameter | Sorvall RC6 Plus (245 lab) | Sorvall WX+ Ultra (518 lab) |
+|---|---:|---:|
+| Classification | Superspeed centrifuge | Ultracentrifuge |
+| Rotor | SS-34 (black rotor) | Fiberlite F37L-8×100 |
+| Rotor material | Aluminum | Carbon fiber |
+| Rotor type | Fixed angle | Fixed angle |
+| Rotor angle | 34° | 25° |
+| Maximum speed | 20,000 rpm | 37,000 rpm |
+| **Maximum RCF** | **47,808 × g** | **182,460 × g** |
+| Minimum radius | 3.27 cm | 4.88 cm |
+| Maximum radius | 10.70 cm | 11.90 cm |
+| Calculated average radius | 6.985 cm | 8.39 cm |
+| Nominal capacity | 8 × 50 mL | 8 × 100 mL |
+| Maximum sample density | 1.2 g/mL | 1.2 g/mL |
+
+**For a target particle diameter of 0.1 µm (100 nm):**
+
+| Maximum RCF | RC6 Plus (SS-34) | WX+ Ultra (F37L-8×100) | Time reduction |
+|---:|---:|---:|---:|
+| 10,000 × g | 23.52 min | 19.67 min | 16.4% |
+| 12,500 × g | 18.81 min | 15.73 min | 16.4% |
+| 20,000 × g | 11.76 min | 9.83 min | 16.4% |
+| 23,600 × g | 9.96 min | 8.33 min | 16.4% |
+
+:::
 
 [Back to top](#top)
 
@@ -1032,23 +1135,55 @@ Our research is focused on
 
 -   Pre-heat the fluids to **37 C.** When not using them, store them in the fridge at 4 Celcius.
 -   Use **ALEC scale** because that one has the capacity to measure 3 decimal figures.
--   Add **0.010 grams of mass to 50 mL of lung fluid**. Prepare triplicates of each sample, to achieve a 1:5000 solid to liquid ratio. (1 / 5000 = 0.0002 factor)
+-   Work on a 1:5000 solid to solution ratio (1 / 5000 = 0.0002 factor), here are two options:
+    - Add **0.010 grams of mass to 50 mL of lung fluid**. 
+    - Add **0.006 grams of mass to 30 mL of lung fluid**. 
+-   Prepare triplicates of each sample.
 -   Wrap each vessel with aluminum foil to avoid photo-oxidation.
 -   Prepare 6 replicates per sample, because we need 3 for 1-hour incubation time, and other 3 for 24-hour incubation time.
 -   Rotate in Rotisserie inside the pre-heated incubator for 1 hour at **37 Celcius. Rotation of 60 rpm.**
--   Take the 1 hour incubation samples to the centrifuge.
+-   Take the 1 hour incubation samples into the centrifuge.
 
 **Centrifuge**
 
--   Use the Thermo Scientific Sorvall WX+ ultracentrifuge in 518 lab.
+Procedures below are based on settlement of particles of max diameter 10 um and minimum diameter 0.1 um.
+
+***If using the Thermo Scientific Sorvall WX+ ultracentrifuge in 518 lab:***
+
+![](SOP_files/figures/Centrifuge_518.png){width="3in"}
+![](SOP_files/figures/Centrifuge_518_rotor.png){width="2.5in"}
+![](SOP_files/figures/Centrifuge_518_bottle.png){width="2.5in"}
+
 -   Rotor: Fiberlite F37L-8×100 fixed-angle.
 -   Bottles: 010-1333 polycarbonate bottles.
--   Set the velocity to **12,260 rpm**, which for this specific rotor is **20,000 × g** at the maximum rotor radius.
+-   Set the velocity to **12,260 rpm**, which for this specific rotor is **20,000 × g** of RCF at the maximum rotor radius.
 -   Centrifuge for **10 min**.
 -   The rotor can fit just **8 vessels per time**. Refer to the rounds calculation tab to check how to organize the rounds of centrifuge.
+
+***If using the Sorvall RC6 Plus in 245 lab:***
+
+![](SOP_files/figures/Centrifuge_245_open.png){width="3in"}
+![](SOP_files/figures/Centrifuge_245_rotor_SS34.png){width="2.5in"}
+![](SOP_files/figures/Centrifuge_245_tubes.png){width="2.5in"}
+
+
+-   Rotor: SS-34 rotor code 05
+-   Tubes: Thermo Scientific Nalgene. Oak Ridge Centrifuge Tube with Sealing Cap, PPCO. Size: 30mL. Cat. No. 3139-0030
+-   Set the velocity to **14,000 rpm**, which for this specific rotor is **23,500 × g** of RCF at the maximum rotor radius.
+-   Centrifuge for **15 min**.
+-   The rotor can fit just **8 vessels per time**. Refer to the rounds calculation tab to check how to organize the rounds of centrifuge.
+
+**Filtrate**
+
+![Syringe filters](SOP_files/figures/Syringe_filters.png){width="6in"}
+
 -   Separate the supernatant solution.
--   Using a syringe, filter the supernatant with **0.22 um** acid washed hydrophobic polypropylene GHP membranes (acro-disc, Pall Corp. PN 28139).
+-   Using a syringe, filter the supernatant, here are two examples:
+    - **0.22 um** acid washed hydrophobic polypropylene GHP membranes (acro-disc, Pall Corp. PN 28139).
+    - **0.22 um** acid washed Foxx hydrophilic PTFE membrane (EZFlow Syringe Filter).
 -   Store supernatant at 4 Celcius until analysis in ALEC.
+
+
 
 **Analyses**
 
@@ -1072,10 +1207,10 @@ Our research is focused on
 -   10 mL pipette
 -   10 mL pipette tips
 -   EDTA, HCl, HNO3 for conservation of species
--   ALEC scale (for 3 decimal figures)
+-   Scale (with 4 decimal figures)
 -   weightboats
 -   Heater
--   Centrifuge
+-   Centrifuge and rotors
 -   Incubator
 -   Rotisserie
 
@@ -1154,8 +1289,8 @@ Round 6 (PSF)
 
 ::: callout-important
 -   "CE" clears the centrifuge alarm, if it ever get activated.
--   Metal Free Tubes maximum speed is 1200 RCF.
--   Ultra 30 mL darkish tubes, have a maximum speed of 1500 RCF.
+-   Metal Free Tubes VWR Centrifuge Tubes maximum force is 12500xg RCF.
+-   Ultra 30 mL darkish tubes, have a maximum speed of 1500xg RCF.
 -   Clean the rotors with wipes or water.
 :::
 
@@ -1481,7 +1616,9 @@ Inductively Coupled Plasma Mass Spectrometer (ICP-MS)
 
 -   Take 10 mL of the sample
 
--   Add: - 500 uL of 0.250 M EDTA added to 10 mL sample (Fe conc \< 500 mg/L) **or** - 100 uL of 0.125 M EDTA added to 10 mL sample (Fe conc \< 10 mg/L) **or**
+-   Add: - 500 uL of 0.250 M EDTA added to 10 mL sample (Fe conc \< 500 mg/L) **or** 
+
+- 100 uL of 0.125 M EDTA added to 10 mL sample (Fe conc \< 10 mg/L) **or**
 
 -   Dilution factor = Final Volume / Initial Volume = 10/1 = 10
 

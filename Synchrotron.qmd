@@ -456,7 +456,158 @@ This example shows how to use Larch from Python/Jupyter for basic XAFS data proc
 
 # **BEAMLINE PROTOCOLS**
 
-## **SSRL BL 11-2 XAS**
+## **SSRL BL 11-2 XAS (New software _ Nov. 2026)**
+
+**MOTORS FUNCTIONS**
+
+- TBL2MONO: Energy in eV
+- TBL2VERT: Rear table vertical position
+- TBL2HORZ: Rear table horizontal
+- VERT_ADC: Vertical sample position
+- HORZ_ADC: Horizontal sample position
+- S1VGAP: Vertical beam size in mm
+- S1HGAP: Horizontal beam size in mm
+- Detector: Germanium detector position
+- SOL_HORZ: Horizontal SOller slit positioner
+- SOL_VERT: Vertical SOller slit positioner
+
+
+Make sure the cryostat is around to start mounting your samples.
+Put on cryostat on the beamline setup.
+Start pump and make sure the pressure is very low, around:
+Fill up the cryostat with Liquid Nitrogen. Refill this every 12 hours.
+
+Set your element
+Alpha number / 10
+
+**GAS MIXER**
+
+Got to Gas Mixer shortcut located at the desktop.
+Check **I0-2 (back table)**
+Helium check once a day to make sure it is ***above 2.0 bar*** pressure.
+Helium is so light it leaks a lot, so check this value once a day.
+Refill the gas mixer of of I0-2 (back table) to get a target of ***2.4 bar***.
+
+Check I1-2 and I2-2 for Nitrogen.
+It should be around 3.0 bar.
+Go to ICS control
+and go to: Channel 1 ON (not channel 0, which is first in row, but channel 1)
+
+**GAINS AND OFFSET**
+
+Go to Ion Control Chamber and check:
+
+*GAINS (Beam ON)*
+- I0, I1, I2 have to be between 0.3 to 3.0
+
+*OFFSET (Beam OFF)*
+- I0, I1, I2 have to be the smallest positive number.
+- Try to go as low as possible, but never negative.
+
+
+Turn OFF Beam
+You close it through button that says ON/OFF in Ion Chamber Controls.
+
+
+**CAMERA**
+Live view - AXIS M506 is the link to the beam camera.
+
+**DETECTOR? MOTOR**
+Scan Motor -> Full Data File: ***xsp24.adet***
+(*we are using fluorescence not transmission here because nothing will go through*)
+Take protector cap off the detector.
+Open the Germanium detector by clicking the hamburger menu "Web Ge"
+Make sure we above the element edge.
+Soller slits off to find windows of my sample is easier.
+Put the iron foil on the reference.
+
+**FINDING WINDOWS**
+
+**VERT_ADC** are my vertical sample positions
+***Absolute*** scan. From 5 (top) to 60 (bottom). Increments of 0.5 Time 0.2.
+Plot the ***I1 Transmission*** to see it.
+On the plotter go to the middle of each window and take note on those positions of your sample.
+
+**HORZ_ADC**
+Scan it from top to bottom limits, those limits are shown in the XAS Aligning Scan.
+This should be the same value for all your samples. Around 67.2.
+
+After finding the windows we move to the sample with highest concentration to check that my channels are not being blasted.
+
+**MOVE DETECTOR FURTHER**
+- Move the detector further of the sample. For ***ABSOLUTE***, the higher the number is further away from sample, the lower the number is closest to the sample.
+- On the table carrying the detector, each point of the grid of the table is separated 25mm, so you can have that as guide for how much you need to move.
+
+**ELEMENT FOIL FILTER**
+- Add the Z-1 foil filter. If analyzing Iron, then the foil filter required will be Manganese.
+
+**SOLLER SLITS**
+- Add the soller slits to the detector
+- Scan their position.
+- Plot fluorescence: ***XSP_SUM(SCA1)***
+- ***SOL_VERT*** in Motor of the XAS Alignment Scan. 
+- Scan from top (0) to bottom limit (45), you can check the limits in the XAS Data Collector, section for Motor Controls. Hit ***Apply*** and ***Start Scan***.
+- Move to the middle and hit ***Accept Position***
+- ***SOL_HORZ*** Also scan the entire range, and select the position in the middle of the plot. ***Accept Position***.
+
+*Sometimes this sends an error about reverse the coordinates of the range to scan, just accept it.*
+
+![](Synchrotron_files/figures/BL11-2/New_Software_Nov_2026/XAS_Data_Collector_Motor_Controls.PNG){width="4in"}
+
+**CHECK YOUR CHANNEL COUNTS**
+
+- Go to the ***Ge Detector Setup***
+- on the left right there is the ***Detector Geometry***, showing all the channels.
+- Hit ***Count*** to make sure all your channels are not red.
+- The SCA1 should always be below 50,000.
+- If we see a value like 90,000 we will need to decrease it by half to be in range, so we decrease the S1HGAP to half, narrowing our beam size to half.
+
+***S1HGAP BEAM SIZE CHECK***
+
+- Go to each VERT_ADC position for each sample, and make sure that all the counts are ok. If there is a sample that shows red channels, change your S1HGAP for that specific sample.
+- Take note on each of the S1HGAP for each sample.
+
+***SETUP REGIONS***
+
+- Go to the Regions Wizard.
+- New
+- Choose the element of interest.
+
+***Background***
+
+- First line is the background region.
+- For iron:
+- Type: eV. Start: 6881.300 Stop: 7091.300. Increment 10.00 Count Time 1.0.
+
+
+
+
+***Edge region***
+
+- Second line is the edge region.
+- For iron:
+- Type: eV. Start: 7091.300 Stop: 7141.299. Increment 0.352 Count Time 1.0.
+
+***EXAFS region***
+
+- Third line is the EXAFS region.
+- For iron:
+- Type: eV. Start: 7091.300 Stop: 7141.299. Increment 0.352 Count Time 1.0.
+
+![BL 11-2](Synchrotron_files/figures/BL11-2/New_Software_Nov_2026/XAS_Data_Collector_Region.png){width="4in"}
+
+- Save As: for example ***"Fe_K_12"***
+- Make Current
+
+
+- Make sure the Gains and Offset are good again.
+
+After Starting Queu
+- Check your data is collecting OK by hitting the plotter, ans checking ALL your channels by selecting XSP_SUM
+
+
+
+## **SSRL BL 11-2 XAS (Old software)**
 
 ![BL 11-2](Synchrotron_files/figures/BL11-2/BL11-2.png){width="4in"}
 
@@ -470,6 +621,8 @@ This example shows how to use Larch from Python/Jupyter for basic XAFS data proc
 
 ::: panel-tabset
 ### **CHALO**
+
+![Diagram about Sample getting hit by beamline](Synchrotron_files/figures/beamline_reference.png)
 
 #### **CALIBRATION**
 
